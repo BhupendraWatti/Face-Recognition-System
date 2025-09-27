@@ -1,0 +1,10 @@
+PyQt5
+mysql-connector-python
+cryptography
+dlib-19.22.99-cp310-cp310-win_amd64.whl
+face-recognition
+numpy
+opencv-python
+pillow
+React 
+fastapi
